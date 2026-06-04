@@ -1,10 +1,10 @@
-# 🛍️ ShopSmart AI — Multimodal RAG E-Commerce Product Assistant
+#  ShopSmart AI — Multimodal RAG E-Commerce Product Assistant
 
 An AI-powered shopping assistant that combines **Vision AI**, **Vector Search**, and **LLM** to answer product queries with rich, contextual responses. Upload a product image, ask a question, and get intelligent recommendations.
 
 ---
 
-## 🏗️ Architecture
+##  Architecture
 
 ```
 ┌──────────────────────────────────────────────────────────────────┐
@@ -57,7 +57,7 @@ An AI-powered shopping assistant that combines **Vision AI**, **Vector Search**,
 
 ---
 
-## 📁 Project Structure
+##  Project Structure
 
 ```
 project/
@@ -81,7 +81,7 @@ project/
 
 ---
 
-## 🚀 Setup & Run
+##  Setup & Run
 
 ### Prerequisites
 - Python 3.9+
@@ -119,7 +119,7 @@ The app will open at `http://localhost:8501`.
 
 ---
 
-## 🧪 Example Queries to Test
+##  Example Queries to Test
 
 | Query | What It Does |
 |-------|-------------|
@@ -133,7 +133,7 @@ The app will open at `http://localhost:8501`.
 
 ---
 
-## ➕ How to Add More Products
+##  How to Add More Products
 
 1. Open `data/products.json`
 2. Add new product entries following this schema:
@@ -162,7 +162,7 @@ python data/build_index.py
 
 ---
 
-## 🔧 Tech Stack
+##  Tech Stack
 
 | Component | Technology |
 |-----------|------------|
@@ -175,6 +175,4 @@ python data/build_index.py
 
 ---
 
-## 📄 License
 
-MIT License — feel free to use, modify, and distribute.
