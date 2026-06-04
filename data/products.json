@@ -1,0 +1,379 @@
+[
+  {
+    "id": "P001",
+    "name": "MacBook Pro 16-inch M3 Pro",
+    "category": "laptops",
+    "brand": "Apple",
+    "color": "Space Black",
+    "price": 2499.00,
+    "specs": {
+      "processor": "Apple M3 Pro",
+      "ram": "18GB Unified Memory",
+      "storage": "512GB SSD",
+      "display": "16.2-inch Liquid Retina XDR",
+      "battery": "22 hours",
+      "weight": "2.14 kg"
+    },
+    "description": "The MacBook Pro 16-inch with M3 Pro chip delivers exceptional performance for demanding workflows. Features a stunning Liquid Retina XDR display, up to 22 hours of battery life, and a sleek Space Black finish.",
+    "image_url": "https://store.storeimages.cdn-apple.com/4982/as-images.apple.com/is/mbp16-spaceblack-select-202310",
+    "purchase_link": "https://www.apple.com/shop/buy-mac/macbook-pro"
+  },
+  {
+    "id": "P002",
+    "name": "Dell XPS 15 9530",
+    "category": "laptops",
+    "brand": "Dell",
+    "color": "Platinum Silver",
+    "price": 1299.99,
+    "specs": {
+      "processor": "Intel Core i7-13700H",
+      "ram": "16GB DDR5",
+      "storage": "512GB SSD",
+      "display": "15.6-inch OLED 3.5K",
+      "battery": "13 hours",
+      "weight": "1.86 kg"
+    },
+    "description": "The Dell XPS 15 combines a breathtaking 3.5K OLED display with 13th Gen Intel performance. Its InfinityEdge design and premium aluminum chassis make it the ultimate creator laptop.",
+    "image_url": "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/notebooks/xps-notebooks/xps-15-9530/media-gallery/silver/notebook-xps-15-9530-t-silver-gallery-1.psd",
+    "purchase_link": "https://www.dell.com/xps-15"
+  },
+  {
+    "id": "P003",
+    "name": "Lenovo ThinkPad X1 Carbon Gen 11",
+    "category": "laptops",
+    "brand": "Lenovo",
+    "color": "Deep Black",
+    "price": 1449.00,
+    "specs": {
+      "processor": "Intel Core i7-1365U",
+      "ram": "16GB LPDDR5",
+      "storage": "512GB SSD",
+      "display": "14-inch 2.8K OLED",
+      "battery": "15 hours",
+      "weight": "1.12 kg"
+    },
+    "description": "The ThinkPad X1 Carbon Gen 11 is an ultralight business laptop with a vibrant 2.8K OLED display, legendary ThinkPad keyboard, and enterprise-grade security features.",
+    "image_url": "https://www.lenovo.com/medias/lenovo-laptop-thinkpad-x1-carbon-gen-11-14-inch-intel-hero.png",
+    "purchase_link": "https://www.lenovo.com/thinkpad-x1-carbon"
+  },
+  {
+    "id": "P004",
+    "name": "ASUS ROG Zephyrus G14",
+    "category": "laptops",
+    "brand": "ASUS",
+    "color": "Moonlight White",
+    "price": 1599.99,
+    "specs": {
+      "processor": "AMD Ryzen 9 7940HS",
+      "ram": "16GB DDR5",
+      "storage": "1TB SSD",
+      "display": "14-inch QHD+ 165Hz",
+      "gpu": "NVIDIA RTX 4060",
+      "weight": "1.72 kg"
+    },
+    "description": "The ROG Zephyrus G14 packs desktop-class gaming performance into a compact 14-inch form factor. With AMD Ryzen 9 and RTX 4060, it handles AAA gaming and content creation with ease.",
+    "image_url": "https://dlcdnwebimgs.asus.com/gain/F42B1652-7AC7-4C67-BE84-3908AC0C379F/w717/h525",
+    "purchase_link": "https://www.asus.com/laptops/rog-zephyrus-g14"
+  },
+  {
+    "id": "P005",
+    "name": "Nike Air Max 270",
+    "category": "sneakers",
+    "brand": "Nike",
+    "color": "Black/White",
+    "price": 150.00,
+    "specs": {
+      "type": "Lifestyle/Running",
+      "sole": "Air Max 270 unit",
+      "upper": "Mesh and synthetic",
+      "closure": "Lace-up",
+      "sizes": "6-15 US Men"
+    },
+    "description": "The Nike Air Max 270 features Nike's biggest heel Air unit yet for a super-soft ride. The stretchy inner sleeve and foam midsole keep you comfortable all day long.",
+    "image_url": "https://static.nike.com/a/images/c_limit,w_592,f_auto/t_product_v1/air-max-270-mens-shoes.jpg",
+    "purchase_link": "https://www.nike.com/air-max-270"
+  },
+  {
+    "id": "P006",
+    "name": "Adidas Ultraboost 23",
+    "category": "sneakers",
+    "brand": "Adidas",
+    "color": "Core Black/Cloud White",
+    "price": 190.00,
+    "specs": {
+      "type": "Running",
+      "sole": "Boost midsole",
+      "upper": "Primeknit+",
+      "closure": "Lace-up",
+      "sizes": "5-14 US Men"
+    },
+    "description": "The Ultraboost 23 delivers incredible energy return with every step thanks to the responsive Boost midsole. The Primeknit+ upper provides a snug, adaptive fit.",
+    "image_url": "https://assets.adidas.com/images/h_840,f_auto,q_auto,fl_lossy,c_fill,g_auto/ultraboost-23-shoes.jpg",
+    "purchase_link": "https://www.adidas.com/ultraboost"
+  },
+  {
+    "id": "P007",
+    "name": "New Balance 990v6",
+    "category": "sneakers",
+    "brand": "New Balance",
+    "color": "Grey",
+    "price": 199.99,
+    "specs": {
+      "type": "Lifestyle/Running",
+      "sole": "FuelCell midsole",
+      "upper": "Pig suede and mesh",
+      "closure": "Lace-up",
+      "sizes": "4-16 US Men",
+      "made_in": "USA"
+    },
+    "description": "The 990v6 continues the legacy of the iconic 990 series. Made in USA with premium suede and mesh, featuring FuelCell cushioning for all-day comfort and timeless style.",
+    "image_url": "https://nb.scene7.com/is/image/NB/m990gl6_nb_02_i",
+    "purchase_link": "https://www.newbalance.com/990v6"
+  },
+  {
+    "id": "P008",
+    "name": "Converse Chuck 70 High Top",
+    "category": "sneakers",
+    "brand": "Converse",
+    "color": "Parchment/Garnet",
+    "price": 85.00,
+    "specs": {
+      "type": "Lifestyle",
+      "sole": "Rubber",
+      "upper": "Canvas",
+      "closure": "Lace-up",
+      "sizes": "3.5-15 US Men"
+    },
+    "description": "The Chuck 70 brings vintage craftsmanship to the classic silhouette with heavier canvas, improved cushioning, and a glossy rubber foxing tape for a premium retro look.",
+    "image_url": "https://www.converse.com/dw/image/v2/BCZC_PRD/on/demandware.static/chuck-70-high-top.png",
+    "purchase_link": "https://www.converse.com/chuck-70"
+  },
+  {
+    "id": "P009",
+    "name": "Sony WH-1000XM5",
+    "category": "headphones",
+    "brand": "Sony",
+    "color": "Black",
+    "price": 348.00,
+    "specs": {
+      "type": "Over-ear Wireless",
+      "driver": "30mm",
+      "anc": "Industry-leading ANC",
+      "battery": "30 hours",
+      "codec": "LDAC, AAC, SBC",
+      "weight": "250g"
+    },
+    "description": "The WH-1000XM5 sets the gold standard for noise cancelling headphones with two processors controlling 8 microphones. Auto NC Optimizer adapts to any environment for pristine sound.",
+    "image_url": "https://www.sony.com/image/5d02da5df552836db894cead8a68f5f3",
+    "purchase_link": "https://www.sony.com/wh-1000xm5"
+  },
+  {
+    "id": "P010",
+    "name": "Apple AirPods Max",
+    "category": "headphones",
+    "brand": "Apple",
+    "color": "Silver",
+    "price": 549.00,
+    "specs": {
+      "type": "Over-ear Wireless",
+      "driver": "Apple-designed 40mm",
+      "anc": "Active Noise Cancellation",
+      "battery": "20 hours",
+      "chip": "Apple H1",
+      "weight": "384.8g"
+    },
+    "description": "AirPods Max combine high-fidelity audio with Active Noise Cancellation and Spatial Audio. The breathable knit mesh canopy and stainless steel frame deliver premium comfort.",
+    "image_url": "https://store.storeimages.cdn-apple.com/4982/as-images.apple.com/is/airpods-max-silver",
+    "purchase_link": "https://www.apple.com/airpods-max"
+  },
+  {
+    "id": "P011",
+    "name": "Bose QuietComfort Ultra",
+    "category": "headphones",
+    "brand": "Bose",
+    "color": "Black",
+    "price": 429.00,
+    "specs": {
+      "type": "Over-ear Wireless",
+      "driver": "Bose custom",
+      "anc": "CustomTune ANC",
+      "battery": "24 hours",
+      "spatial": "Immersive Audio",
+      "weight": "250g"
+    },
+    "description": "The QuietComfort Ultra features Bose Immersive Audio for spatial sound experiences. CustomTune technology personalizes noise cancellation and sound to your ears.",
+    "image_url": "https://assets.bose.com/content/dam/cloudassets/Bose_DAM/Web/consumer_electronics/global/products/headphones/qc-ultra-hp/gallery/QCUltra_Black_01.png",
+    "purchase_link": "https://www.bose.com/quietcomfort-ultra-headphones"
+  },
+  {
+    "id": "P012",
+    "name": "Sennheiser Momentum 4 Wireless",
+    "category": "headphones",
+    "brand": "Sennheiser",
+    "color": "Graphite",
+    "price": 349.95,
+    "specs": {
+      "type": "Over-ear Wireless",
+      "driver": "42mm transducer",
+      "anc": "Adaptive Noise Cancellation",
+      "battery": "60 hours",
+      "codec": "aptX, AAC, SBC",
+      "weight": "293g"
+    },
+    "description": "The Momentum 4 Wireless delivers Sennheiser's signature audiophile sound with an incredible 60-hour battery life. The sleek, minimalist design folds flat for portability.",
+    "image_url": "https://assets.sennheiser.com/img/25816/x1_desktop_MOMENTUM-4-Wireless_Black_Product-Image_Hero_v2.jpg",
+    "purchase_link": "https://www.sennheiser.com/momentum-4-wireless"
+  },
+  {
+    "id": "P013",
+    "name": "iPhone 15 Pro Max",
+    "category": "smartphones",
+    "brand": "Apple",
+    "color": "Natural Titanium",
+    "price": 1199.00,
+    "specs": {
+      "processor": "A17 Pro",
+      "ram": "8GB",
+      "storage": "256GB",
+      "display": "6.7-inch Super Retina XDR",
+      "camera": "48MP + 12MP + 12MP",
+      "battery": "4422 mAh"
+    },
+    "description": "iPhone 15 Pro Max features a titanium design, A17 Pro chip, and a 5x optical zoom camera system. It's the most powerful iPhone ever with console-level gaming capabilities.",
+    "image_url": "https://store.storeimages.cdn-apple.com/4982/as-images.apple.com/is/iphone-15-pro-max-natural-titanium",
+    "purchase_link": "https://www.apple.com/iphone-15-pro"
+  },
+  {
+    "id": "P014",
+    "name": "Samsung Galaxy S24 Ultra",
+    "category": "smartphones",
+    "brand": "Samsung",
+    "color": "Titanium Gray",
+    "price": 1299.99,
+    "specs": {
+      "processor": "Snapdragon 8 Gen 3",
+      "ram": "12GB",
+      "storage": "256GB",
+      "display": "6.8-inch Dynamic AMOLED 2X",
+      "camera": "200MP + 50MP + 12MP + 10MP",
+      "battery": "5000 mAh"
+    },
+    "description": "The Galaxy S24 Ultra is Samsung's ultimate smartphone with Galaxy AI, a 200MP camera, built-in S Pen, and a titanium frame. Capture professional-grade photos and videos.",
+    "image_url": "https://images.samsung.com/is/image/samsung/p6pim/galaxy-s24-ultra-titanium-gray",
+    "purchase_link": "https://www.samsung.com/galaxy-s24-ultra"
+  },
+  {
+    "id": "P015",
+    "name": "Google Pixel 8 Pro",
+    "category": "smartphones",
+    "brand": "Google",
+    "color": "Obsidian",
+    "price": 999.00,
+    "specs": {
+      "processor": "Google Tensor G3",
+      "ram": "12GB",
+      "storage": "128GB",
+      "display": "6.7-inch LTPO OLED",
+      "camera": "50MP + 48MP + 48MP",
+      "battery": "5050 mAh"
+    },
+    "description": "The Pixel 8 Pro harnesses Google AI for incredible photography with Magic Eraser, Best Take, and Audio Magic Eraser. The Tensor G3 chip delivers smart, helpful experiences.",
+    "image_url": "https://lh3.googleusercontent.com/pixel-8-pro-obsidian.png",
+    "purchase_link": "https://store.google.com/pixel-8-pro"
+  },
+  {
+    "id": "P016",
+    "name": "Sony Alpha A7 IV",
+    "category": "cameras",
+    "brand": "Sony",
+    "color": "Black",
+    "price": 2498.00,
+    "specs": {
+      "sensor": "33MP Full-Frame Exmor R",
+      "processor": "BIONZ XR",
+      "autofocus": "759-point Phase Detection",
+      "video": "4K 60fps",
+      "stabilization": "5-axis IBIS",
+      "weight": "658g (body)"
+    },
+    "description": "The Alpha A7 IV is the perfect hybrid camera for photos and videos. With a 33MP full-frame sensor, real-time tracking AF, and 4K 60fps recording, it excels at everything.",
+    "image_url": "https://www.sony.com/image/a7iv-hero",
+    "purchase_link": "https://www.sony.com/alpha-a7-iv"
+  },
+  {
+    "id": "P017",
+    "name": "Canon EOS R6 Mark II",
+    "category": "cameras",
+    "brand": "Canon",
+    "color": "Black",
+    "price": 2499.00,
+    "specs": {
+      "sensor": "24.2MP Full-Frame CMOS",
+      "processor": "DIGIC X",
+      "autofocus": "Dual Pixel CMOS AF II",
+      "video": "4K 60fps (6K oversampled)",
+      "stabilization": "8-stop IBIS",
+      "weight": "670g (body)"
+    },
+    "description": "The EOS R6 Mark II is a high-speed hybrid camera with 40fps continuous shooting and 6K oversampled 4K video. Subject detection AF tracks people, animals, and vehicles with precision.",
+    "image_url": "https://www.usa.canon.com/media/catalog/product/eos-r6-mark-ii.png",
+    "purchase_link": "https://www.usa.canon.com/eos-r6-mark-ii"
+  },
+  {
+    "id": "P018",
+    "name": "Fujifilm X-T5",
+    "category": "cameras",
+    "brand": "Fujifilm",
+    "color": "Silver",
+    "price": 1699.00,
+    "specs": {
+      "sensor": "40.2MP APS-C X-Trans 5 HR",
+      "processor": "X-Processor 5",
+      "autofocus": "Phase Detection",
+      "video": "6.2K 30fps",
+      "stabilization": "7-stop IBIS",
+      "weight": "557g (body)"
+    },
+    "description": "The X-T5 is a photographer's camera with a 40.2MP sensor and retro dial-based controls. Fujifilm's legendary film simulations produce beautiful colors straight out of camera.",
+    "image_url": "https://fujifilm-x.com/products/cameras/x-t5/x-t5-silver.jpg",
+    "purchase_link": "https://fujifilm-x.com/products/cameras/x-t5"
+  },
+  {
+    "id": "P019",
+    "name": "HP Spectre x360 14",
+    "category": "laptops",
+    "brand": "HP",
+    "color": "Nightfall Black",
+    "price": 1399.99,
+    "specs": {
+      "processor": "Intel Core Ultra 7 155H",
+      "ram": "16GB LPDDR5x",
+      "storage": "1TB SSD",
+      "display": "14-inch 2.8K OLED Touch",
+      "battery": "17 hours",
+      "weight": "1.34 kg"
+    },
+    "description": "The Spectre x360 14 is a stunning 2-in-1 convertible with a vivid 2.8K OLED touchscreen, Intel Core Ultra AI processors, and a gem-cut design that turns heads.",
+    "image_url": "https://ssl-product-images.www8-hp.com/spectre-x360-14.png",
+    "purchase_link": "https://www.hp.com/spectre-x360-14"
+  },
+  {
+    "id": "P020",
+    "name": "OnePlus 12",
+    "category": "smartphones",
+    "brand": "OnePlus",
+    "color": "Flowy Emerald",
+    "price": 799.99,
+    "specs": {
+      "processor": "Snapdragon 8 Gen 3",
+      "ram": "12GB LPDDR5X",
+      "storage": "256GB UFS 4.0",
+      "display": "6.82-inch 2K LTPO AMOLED",
+      "camera": "50MP + 64MP + 48MP (Hasselblad)",
+      "battery": "5400 mAh, 100W charging"
+    },
+    "description": "The OnePlus 12 combines flagship Snapdragon 8 Gen 3 performance with Hasselblad-tuned cameras and blazing 100W SUPERVOOC charging. The 2K LTPO display offers butter-smooth visuals.",
+    "image_url": "https://oasis.opstatics.com/content/dam/oasis/page/2024/oneplus-12-emerald.png",
+    "purchase_link": "https://www.oneplus.com/oneplus-12"
+  }
+]
