@@ -2,6 +2,9 @@
 
 An AI-powered shopping assistant that combines **Vision AI**, **Vector Search**, and **LLM** to answer product queries with rich, contextual responses. Upload a product image, ask a question, and get intelligent recommendations.
 
+Demo:
+
+https://www.loom.com/share/468ed8f26c8748129628f74a255bd81c
 ---
 
 ##  Architecture
